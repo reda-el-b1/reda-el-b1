@@ -6,8 +6,6 @@
 
 *Building for the web. Engineering clearer context for AI.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-REDA.el__b1-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/reda-el-b1)
-[![Focus](https://img.shields.io/badge/Focus-Web%20Development%20%7C%20AI-0A84FF?style=for-the-badge)](https://github.com/reda-el-b1)
 
 </div>
 
@@ -26,7 +24,7 @@ I'm a web development student at **Solicode**, interested in building practical 
 
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,json,git,github&theme=dark)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,php,json,mysql,git,github&theme=dark)](https://skillicons.dev)
 
 </div>
 
