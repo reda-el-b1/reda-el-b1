@@ -6,8 +6,8 @@
 
 *Building for the web. Engineering clearer context for AI.*
 
-[![GitHub](https://img.shields.io/badge/GitHub-REDA.el__b1-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/reda123454321)
-[![Focus](https://img.shields.io/badge/Focus-Web%20Development%20%7C%20AI-0A84FF?style=for-the-badge)](https://github.com/reda123454321)
+[![GitHub](https://img.shields.io/badge/GitHub-REDA.el__b1-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/reda-el-b1)
+[![Focus](https://img.shields.io/badge/Focus-Web%20Development%20%7C%20AI-0A84FF?style=for-the-badge)](https://github.com/reda-el-b1)
 
 </div>
 
