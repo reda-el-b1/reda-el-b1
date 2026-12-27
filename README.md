@@ -17,8 +17,8 @@ I'm a web development student at **Solicode**, interested in building practical 
 
 - 💻 Focused on **Full Stack Web Development**
 - 🤖 Exploring **Context Engineering** and Prompt Engineering
-- 🧩 Interested in designing clear instructions and useful context for AI systems
-- 🌱 Learning through hands-on projects and continuous practice
+- 📘Interested in designing clear instructions and useful context for AI systems
+- 🦾 Learning through hands-on projects and continuous practice
 
 ## Tech Stack
 
